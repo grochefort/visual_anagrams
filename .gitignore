@@ -10,4 +10,5 @@ wheels/
 .venv
 *.gif
 *.png
+!examples/*.gif
 .DS_Store
