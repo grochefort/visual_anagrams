@@ -6,6 +6,8 @@ This is a minimal implementation of the method from [Visual Anagrams](https://da
 
 Visit my [blog](https://blog.gillesrochefort.com/blog/2026-12-23-visual-anagram/) for more examples and explanation.
 
+![horse](examples/horse.gif) ![duck](examples/duck.gif)
+
 ## How it works
 
 At each denoising step:
