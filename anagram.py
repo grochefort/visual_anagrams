@@ -14,6 +14,14 @@ seed, size, steps, guidance_scale = 3, 256, 50, 3.5
 # prompts = ["an oil painting of a horse", "an oil painting of a snowy mountain village"]
 # seed, size, steps, guidance_scale = 0, 256, 50, 5
 
+# cat and dog
+#prompts = ["an charcoal drawing of a dog", "an charcoal drawing of a cat"]
+#seed, size, steps, guidance_scale = 3, 256, 50, 5.0
+
+# Boat
+# prompts = ["a water painting of an ocean landscape with a boat at sunset", "a water painting of a women face half visible"]
+# seed, size, steps, guidance_scale = 3, 256, 50, 5
+
 # Transformation is a clockwise rotation
 views = [(lambda x: x, lambda x: x),
          (lambda x: x.rot90(-1, (-2, -1)), lambda x: x.rot90(1, (-2, -1)))]
@@ -22,7 +30,7 @@ views = [(lambda x: x, lambda x: x),
 device = "cuda" if torch.cuda.is_available() else "mps" if torch.backends.mps.is_available() else "cpu"
 
 # Photoroom is working in the pixel space
-pipe = PRXPixelPipeline.from_pretrained("Photoroom/prxpixel-t2i", torch_dtype=torch.bfloat16).to(device)
+pipe = PRXPixelPipeline.from_pretrained("Photoroom/prxpixel-t2i", dtype=torch.bfloat16).to(device)
 
 pos, pos_mask, neg, neg_mask = pipe.encode_prompt(prompts)
 pipe.text_encoder = None  # no longer needed, frees memory
