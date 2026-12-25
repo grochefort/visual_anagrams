@@ -1,0 +1,14 @@
+[project]
+name = "anagram"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "accelerate>=1.16.0",
+    "diffusers>=0.43",
+    "ftfy>=6.3.1",
+    "pillow>=13.0.0",
+    "torch>=2.16.0",
+    "transformers>=5",
+]
