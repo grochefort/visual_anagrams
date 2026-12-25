@@ -4,6 +4,8 @@ A visual anagram is a single image that shows a different subject once it is tra
 
 This is a minimal implementation of the method from [Visual Anagrams](https://dangeng.github.io/visual_anagrams/) (Geng et al., CVPR 2024), using two PyTorch hooks around an unmodified `diffusers` pipeline.
 
+Visit my [blog](https://blog.gillesrochefort.com/blog/2026-12-23-visual-anagram/) for more examples and explanation.
+
 ## How it works
 
 At each denoising step:
